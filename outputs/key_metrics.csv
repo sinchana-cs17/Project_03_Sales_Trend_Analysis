@@ -1,0 +1,14 @@
+,value
+order_count,2000
+customer_count,300
+total_revenue,2404233.29
+average_order_value,1202.116645
+best_month,2025-02
+best_month_revenue,232027.19999999998
+worst_month,2025-08
+worst_month_revenue,179783.75
+best_category,Fashion
+best_category_revenue,853984.93
+best_category_share_pct,35.520052631830914
+top10_customer_count,30
+top10_customer_revenue_share_pct,18.938759890476348
